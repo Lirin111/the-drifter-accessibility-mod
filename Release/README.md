@@ -1,6 +1,6 @@
 # The Drifter – Accessibility Mod v1.0.0
 
-**Developer:** Lirin's Workspace  
+**Developer:** Lirin's Workshop  
 **Screen reader:** NVDA (direct API — no Tolk initialisation issues)  
 **Engine:** MelonLoader for Unity
 
@@ -19,7 +19,6 @@ Provides full Text-To-Speech accessibility for **The Drifter** (Powerhoof), a po
 - Chapter title cards ("Chapter 1: Welcoming Party", etc.)
 - Travel map locations
 - Dialog / topic choices
-- Achievements, UI notifications
 
 ---
 
@@ -67,7 +66,7 @@ MelonLoader logs are written to `MelonLoader\Latest.log` in the game folder — 
 
 ## Credits
 
-- **Mod developer:** Lirin's Workspace  
+- **Mod developer:** Lirin's Workshop  
 - **Game:** The Drifter by Powerhoof  
 - **MelonLoader:** https://melonwiki.xyz  
 - **NVDA Controller Client:** NV Access
