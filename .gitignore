@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Don't commit staging artifacts (only the final ZIP + README belong)
+Release/staging/
+Release/TheDrifterAccessibility-*/
+!Release/TheDrifterAccessibility-*.zip
