@@ -1,4 +1,4 @@
-# The Drifter – Accessibility Mod v1.0.0
+# The Drifter – Accessibility Mod v1.0.2
 
 **Developer:** Lirin's Workshop  
 **Screen reader:** NVDA (direct API — no Tolk initialisation issues)  
