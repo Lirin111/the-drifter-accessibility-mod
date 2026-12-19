@@ -1,0 +1,81 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Lirin111/LirinsWorkshop/main/catalog/workshop.schema.json",
+  "schemaVersion": 1,
+  "id": "the-drifter-accessibility",
+  "name": "The Drifter Accessibility Mod",
+  "gameName": "The Drifter",
+  "repo": "the-drifter-accessibility-mod",
+  "description": {
+    "en": "Full screen reader support for The Drifter: menus, dialogue, hotspots, inventory, chapter titles and the travel map. MelonLoader is included.",
+    "pl": "Pełna obsługa czytnika ekranu w The Drifter: menu, dialogi, aktywne punkty, ekwipunek, tytuły rozdziałów i mapa podróży. MelonLoader jest dołączony.",
+    "fr": "Prise en charge complète du lecteur d'écran dans The Drifter : menus, dialogues, points d'intérêt, inventaire, titres de chapitres et carte de voyage. MelonLoader est inclus.",
+    "zh-Hant": "為《The Drifter》加入完整的螢幕閱讀器支援：選單、對話、互動點、物品欄、章節標題與旅行地圖。已內含 MelonLoader。"
+  },
+  "stores": {
+    "steam": [
+      "1170570"
+    ],
+    "gog": [
+      "1629486561"
+    ],
+    "epic": []
+  },
+  "gameCheck": {
+    "anyOf": [
+      [
+        "TheDrifter.exe"
+      ]
+    ]
+  },
+  "gameExe": "TheDrifter.exe",
+  "asset": {
+    "include": [
+      "TheDrifterAccessibility-*.zip"
+    ],
+    "exclude": []
+  },
+  "install": {
+    "type": "extract",
+    "skip": [
+      "MelonLoader/Latest.log",
+      "MelonLoader/Logs/**",
+      "README.md"
+    ],
+    "stripTopFolder": true
+  },
+  "loader": {
+    "name": "MelonLoader",
+    "version": "0.7.1",
+    "architecture": "x64",
+    "included": true
+  },
+  "installedCheck": {
+    "files": [
+      "Mods/TheDrifterAccessibility.dll"
+    ],
+    "knownHashes": [
+      {
+        "file": "Mods/TheDrifterAccessibility.dll",
+        "sha256": "fd2ea1f24a0ddb7d88483d06e88070a93a028e7a45d8f932c2883b0e2d8f0329",
+        "version": "1.0.2"
+      },
+      {
+        "file": "Mods/TheDrifterAccessibility.dll",
+        "sha256": "61ab4dc6e4d8db888e632051a8d3443479daf1b97a1bc631d5eff3e2d777d972",
+        "version": "1.0.1"
+      },
+      {
+        "file": "Mods/TheDrifterAccessibility.dll",
+        "sha256": "8ea9ed9373a8e0be747c1b8337bf616e47c1dfd33a5db510b8609f4335b81e65",
+        "version": "1.0.0"
+      }
+    ]
+  },
+  "keepOnUpdate": [
+    "UserData/**"
+  ],
+  "processNames": [
+    "TheDrifter"
+  ],
+  "readme": "README.md"
+}
